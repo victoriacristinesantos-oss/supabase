@@ -1,0 +1,9 @@
+create table biblioteca (
+ id bigint generated always as produto primary key not null,
+ coluna1 text,
+ coluna2 varchar(15),
+ coluna3 int
+);
+--entidade geralmente se refere a tabela que vocês querem criar--
+--coluna1 foi colocado como texto que é a premissia mais basica de escrita de coluna--
+--coluna2 foi utilizado o varchar para mostrar como você limita a quantidade de caracteres--
